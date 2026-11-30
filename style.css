@@ -1,0 +1,355 @@
+/* CONFIGURAÇÃO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 15vh;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    font-family: "Cormorant", serif;
+    font-size: 1.3em;
+    color: #1C0E24;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+a:hover {
+    color: darkgoldenrod;
+}
+
+/* MENU SUPERIOR */
+.menu {
+    width: 100%;
+    height: 15vh;
+    box-sizing: border-box;
+    padding-top: 1vh;
+    padding-left: 2%;
+    padding-right: 2%;
+    background-color: rgb(223, 76, 203);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    width: 20%;
+    height: 13vh;
+    float: left;
+}
+
+.nav {
+    width: 80%;
+    height: 13vh;
+    float: left;
+    padding-top: 6vh;
+    box-sizing: border-box;
+}
+
+.nav ul {
+    list-style-type: none;
+    padding-left: 15%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.nav ul li {
+    display: inline;
+    padding-right: 7%;
+}
+
+.logo img {
+    width: 32%;
+    height: auto;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 85vh;
+    background-image: url('download.jpg');
+    background-size: 100% 120%;
+    background-position: center;
+    text-align: center;
+    color: rgb(255, 99, 99);
+    padding-top: 25vh;
+    box-sizing: border-box;
+}
+
+.banner img {
+    width: 100px;
+    max-width: 25%;
+    height: auto;
+    margin: 0 auto 2vh;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.banner p {
+    font-family: "Cormorant", serif;
+    font-size: 2em;
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner h1 {
+    font-family: "Cormorant", serif;
+    font-size: 5em;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* SEÇÕES SOBRE E PRODUTOS */
+.p_esq {
+    width: 50%;
+    height: 100vh;
+    float: left;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.p_dir {
+    width: 50%;
+    height: 100vh;
+    float: left;
+    box-sizing: border-box;
+    padding-left: 8%;
+    padding-top: 8%;
+}
+
+.d_esq {
+    width: 50%;
+    height: 100vh;
+    float: left;
+    box-sizing: border-box;
+    padding-left: 5%;
+    padding-top: 8%;
+}
+
+.d_dir {
+    width: 50%;
+    height: 100vh;
+    float: left;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* IMAGENS DAS SEÇÕES */
+.p_dir img {
+    width: 85%;
+    height: 75vh;
+    object-fit: cover;
+}
+
+.d_esq img {
+    width: 85%;
+    height: 75vh;
+    object-fit: cover;
+}
+
+/* TEXTOS */
+.texto {
+    font-family: "Cormorant", serif;
+    font-size: 1.2em;
+    text-align: justify;
+    padding: 10%;
+}
+
+.texto h2 {
+    font-size: 2.2em;
+    margin-bottom: 5%;
+    color: #1C0E24;
+}
+
+.texto p {
+    line-height: 1.5;
+}
+
+.lista {
+    padding-left: 8%;
+    padding-top: 3%;
+    line-height: 1.6;
+}
+
+/* SEÇÃO CONTATO */
+.contato {
+    clear: both;
+    width: 100%;
+    min-height: 45vh;
+    background-color: rgb(189, 103, 255);
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    font-family: "Cormorant", serif;
+}
+
+.contato h2 {
+    font-size: 2.5em;
+    margin-bottom: 2%;
+}
+
+.contato p {
+    font-size: 1.2em;
+    margin-bottom: 1%;
+}
+
+/* RODAPÉ */
+.rodape {
+    clear: both;
+    width: 100%;
+    height: 15vh;
+    background-color: #1C0E24;
+    padding-top: 1vh;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+
+.r_esq {
+    width: 45%;
+    height: 13vh;
+    background-color: #1C0E24;
+    border-right: 1px solid #FFFFFF;
+    float: left;
+    padding-left: 15%;
+    box-sizing: border-box;
+}
+
+.r_dir {
+    width: 45%;
+    height: 13vh;
+    background-color: #1C0E24;
+    float: left;
+    padding-left: 5%;
+    padding-top: 1%;
+    box-sizing: border-box;
+}
+
+.logo_rodape {
+    width: 30%;
+    height: auto;
+}
+
+.r_dir ul {
+    list-style-type: none;
+    color: #fff;
+    font-family: "Cormorant", serif;
+    font-size: 1.2em;
+}
+
+/* ESTILOS ADICIONAIS */
+.noticias {
+    background-color: rgb(246, 242, 249);
+    padding: 20px;
+}
+
+#esportes {
+    color: rgba(4, 129, 182, 0.815);
+    background-color: rgb(228, 232, 236);
+    padding: 18px;
+}
+
+/* EFEITOS DAS IMAGENS */
+img {
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+    margin-top: 5%;
+    box-shadow: 1px 4px 15px 1px;
+    width: 95%;
+    height: auto;
+}
+
+img:hover {
+    transform: translateY(-8px);
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+@media screen and (max-width: 700px) {
+    .menu {
+        height: 15vh;
+    }
+
+    .logo {
+        width: 15%;
+    }
+
+    .logo img {
+        width: 80%;
+    }
+
+    .nav {
+        width: 85%;
+    }
+
+    .nav ul {
+        padding-left: 0;
+    }
+
+    .nav ul li {
+        padding-right: 3%;
+    }
+
+    .nav ul li a {
+        font-size: 0.9em;
+        margin-top: 0;
+    }
+
+    .banner h1 {
+        font-size: 3em;
+    }
+
+    .p_esq,
+    .p_dir,
+    .d_esq,
+    .d_dir {
+        width: 100%;
+        height: auto;
+        float: left;
+    }
+
+    .p_esq,
+    .d_dir {
+        min-height: 55vh;
+    }
+
+    .p_dir,
+    .d_esq {
+        padding: 5%;
+    }
+
+    .p_dir img,
+    .d_esq img {
+        width: 100%;
+        height: 45vh;
+    }
+
+    .contato {
+        height: auto;
+        padding: 10% 5%;
+    }
+
+    .rodape {
+        height: auto;
+        padding: 5%;
+    }
+
+    .r_esq,
+    .r_dir {
+        width: 100%;
+        height: auto;
+        float: left;
+        padding: 5%;
+        text-align: center;
+        border-right: none;
+    }
+
+    .logo_rodape {
+        width: 25%;
+    }
+}
